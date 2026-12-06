@@ -137,3 +137,7 @@ Büyük veri okyanusunda bir deniz feneri inşa ediyorum. Trabzon'dan yönetilen
 <div align="center">
 <sub>© 2024-2025 Akademik Radar Intelligence. All Systems Operational.</sub>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
