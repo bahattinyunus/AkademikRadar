@@ -146,6 +146,7 @@ Büyük veri okyanusunda bir deniz feneri inşa ediyorum. Trabzon'dan yönetilen
 </p>
 
 <p align="center">
-  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+  <strong>BUILDING WHAT COMES NEXT</strong><br/>
+  <sub>Designed &amp; engineered by <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · Bahattin Yunus ÇETİN</sub>
 </p>
 <!-- /ARAT-DYNAMICS-BRAND -->
